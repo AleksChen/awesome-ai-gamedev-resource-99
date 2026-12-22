@@ -34,6 +34,7 @@ The stuff you *can’t afford to ignore* if you're making games nowadays.
 - 🆓 [AI and Games (YouTube)](https://www.youtube.com/channel/UCov_51F0betb6hJ6Gumxg3Q) — Explains how AI works in commercial and indie games.
 - 💰 [Artificial Intelligence for Simple Games (Udemy)](https://www.udemy.com/course/artificial-intelligence-for-simple-games/) — Covers rule-based logic, decision-making, and implementation in Unity.
 - 🆓 [Building an AI-Powered Game (DeepLearning.AI)](https://www.deeplearning.ai/short-courses/building-an-ai-powered-game/) — Short, practical course on creating a game using machine learning agents.
+- 🆓 [Seele AI tutorials](https://www.seeles.ai/tutorials) — Video walkthroughs of AI-assisted game creation, including a shooter and a 3D game.
 
 ---
 
